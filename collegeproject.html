@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Steganography</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>Digital Steganography</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#project">Project</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Digital Steganography</h1>
+    <p>Hide Secret Messages Inside Images</p>
+    <a href="#project" class="btn">Get Started</a>
+</section>
+
+<section id="about">
+    <h2>About Steganography</h2>
+    <p>
+        Digital Steganography is a technique used to hide
+        secret information inside digital images.
+        It helps to protect confidential messages.
+    </p>
+</section>
+
+<section id="project">
+    <h2>Message Hiding Tool</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>Encode Message</h3>
+
+            <label>Select Image</label>
+            <input type="file" id="imageInput" accept="image/png">
+
+            <label>Enter Secret Message</label>
+            <textarea id="message" placeholder="Write your message"></textarea>
+
+            <button onclick="encode()">Hide Message</button>
+
+            <canvas id="canvas" hidden></canvas>
+            <a id="download" hidden>Download Image</a>
+            <p id="status"></p>
+        </div>
+
+        <div class="card">
+            <h3>Decode Message</h3>
+
+            <label>Select Encoded Image</label>
+            <input type="file" id="decodeInput" accept="image/png">
+
+            <button onclick="decode()">Extract Message</button>
+
+            <h4>Hidden Message:</h4>
+            <p id="result">Your message will appear here.</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>Digital Steganography | BCA College Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
